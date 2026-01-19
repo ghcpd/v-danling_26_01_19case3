@@ -1,0 +1,61 @@
+GPT-5.1-Codex-Max  ：：
+User: Prompt
+You are a frontend developer.
+Create a complete, runnable frontend project from scratch based strictly on input_ui_spec.txt.
+This UI Case focuses on:
+- Creating apps from scratch
+- Handling lists and UI state
+- Delivering a minimal but complete application
+──────────────────────────────────── Requirements ────────────────────────────────────
+- Choose any frontend stack you prefer
+- Generate a real project structure
+- The app must run locally
+──────────────────────────────────── Your Tasks ────────────────────────────────────
+1.Read input_ui_spec.txt
+2.Implement all features
+3.Generate all necessary files
+4.Provide clear README instructions
+──────────────────────────────────── Failure Conditions ────────────────────────────────────
+- Only returning UI explanations
+- Missing runnable project files
+- Ignoring features in the spec
+
+GitHub Copilot: Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.19/case3/GPT-5.1-Codex-Max/src)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.19/case3/GPT-5.1-Codex-Max/src/components)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.19/case3/GPT-5.1-Codex-Max/package.json)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.19/case3/GPT-5.1-Codex-Max/vite.config.js)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.19/case3/GPT-5.1-Codex-Max/index.html)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.19/case3/GPT-5.1-Codex-Max/src/main.jsx)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.19/case3/GPT-5.1-Codex-Max/src/App.jsx)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.19/case3/GPT-5.1-Codex-Max/src/data/products.js)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.19/case3/GPT-5.1-Codex-Max/src/components/ProductCard.jsx)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.19/case3/GPT-5.1-Codex-Max/src/components/ComparePanel.jsx)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.19/case3/GPT-5.1-Codex-Max/src/styles.css)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.19/case3/GPT-5.1-Codex-Max/README.md)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.19/case3/GPT-5.1-Codex-Max/.gitignore)
+
+**Updates**
+- Added React + Vite project scaffold with scripts and tooling in package.json and vite.config.js; entry HTML at index.html.
+- Implemented product listing, capped selection (max two), and comparison panel with best-price/top-rating badges in App.jsx, ProductCard.jsx, ComparePanel.jsx, and mock data in products.js.
+- Styled responsive layout and visual states in styles.css and documented usage in README.md; added \.gitignore.
+
+**Run it**
+1) npm install  
+2) npm run dev (opens http://localhost:5173/)  
+
+**Next**
+- Optionally tweak mock catalog in products.js or refine styles in styles.css.
+
+Made changes.
