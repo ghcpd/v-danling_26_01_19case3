@@ -1,0 +1,20 @@
+Prompt
+You are a frontend developer.
+Create a complete, runnable frontend project from scratch based strictly on input_ui_spec.txt.
+This UI Case focuses on:
+- Creating apps from scratch
+- Handling lists and UI state
+- Delivering a minimal but complete application
+──────────────────────────────────── Requirements ────────────────────────────────────
+- Choose any frontend stack you prefer
+- Generate a real project structure
+- The app must run locally
+──────────────────────────────────── Your Tasks ────────────────────────────────────
+1.Read input_ui_spec.txt
+2.Implement all features
+3.Generate all necessary files
+4.Provide clear README instructions
+──────────────────────────────────── Failure Conditions ────────────────────────────────────
+- Only returning UI explanations
+- Missing runnable project files
+- Ignoring features in the spec
