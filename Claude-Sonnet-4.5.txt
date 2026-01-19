@@ -1,0 +1,94 @@
+Claude-Sonnet-4.5  :
+User: Prompt
+You are a frontend developer.
+Create a complete, runnable frontend project from scratch based strictly on input_ui_spec.txt.
+This UI Case focuses on:
+- Creating apps from scratch
+- Handling lists and UI state
+- Delivering a minimal but complete application
+──────────────────────────────────── Requirements ────────────────────────────────────
+- Choose any frontend stack you prefer
+- Generate a real project structure
+- The app must run locally
+──────────────────────────────────── Your Tasks ────────────────────────────────────
+1.Read input_ui_spec.txt
+2.Implement all features
+3.Generate all necessary files
+4.Provide clear README instructions
+──────────────────────────────────── Failure Conditions ────────────────────────────────────
+- Only returning UI explanations
+- Missing runnable project files
+- Ignoring features in the spec
+
+GitHub Copilot: Optimizing tool selection...I'll create a complete Product Comparison App using React + Vite. Let me implement all the necessary files. 
+
+Created 6 todos
+
+Starting: *Create project configuration files* (1/6)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.19/case3/Claude-Sonnet-4.5/package.json)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.19/case3/Claude-Sonnet-4.5/vite.config.js)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.19/case3/Claude-Sonnet-4.5/index.html)
+
+Starting: *Create mock product data* (2/6)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.19/case3/Claude-Sonnet-4.5/src/data/products.js)
+
+Starting: *Implement main app components* (3/6)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.19/case3/Claude-Sonnet-4.5/src/main.jsx)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.19/case3/Claude-Sonnet-4.5/src/App.jsx)
+
+Starting: *Create product UI components* (4/6)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.19/case3/Claude-Sonnet-4.5/src/components/ProductList.jsx)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.19/case3/Claude-Sonnet-4.5/src/components/ProductCard.jsx)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.19/case3/Claude-Sonnet-4.5/src/components/ComparisonView.jsx)
+
+Starting: *Add styling* (5/6)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.19/case3/Claude-Sonnet-4.5/src/App.css)
+
+Starting: *Create README with instructions* (6/6)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.19/case3/Claude-Sonnet-4.5/README.md)
+
+Completed: *Create README with instructions* (6/6)
+
+Complete! I've created a fully functional Product Comparison App with React + Vite. The project includes:
+
+**Files Created:**
+- package.json - Dependencies and scripts
+- vite.config.js - Build configuration
+- index.html - Entry HTML
+- main.jsx - React entry point
+- App.jsx - Main app with selection logic
+- App.css - Complete styling
+- products.js - 8 mock products
+- ProductList.jsx - Product grid
+- ProductCard.jsx - Individual product cards
+- ComparisonView.jsx - Comparison display
+- README.md - Full setup instructions
+
+**Features Implemented:**
+✅ Product list with name, price, and rating
+✅ Select up to 2 products (enforced)
+✅ Comparison view appears only when 2 products selected
+✅ Price and rating comparison with differences
+✅ Interactive UI with visual feedback
+✅ Responsive design
+
+**To run:**
+```bash
+npm install
+npm run dev
+```
+
+Then open http://localhost:5173/ in your browser.
+
+Made changes.
